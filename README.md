@@ -11,7 +11,7 @@
 + |_____|  |_/_/    \_\_|       |_|      \/  \/   |_____|  |_|  \____/
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%24+whoami;itay_twito+%2F%2F+NOC+%26+QA+Specialist+%40+Cybersecurity;%24+cat+education.txt;B.Sc.+Computer+Science+%40+HIT+%2F%2F+Dean's+List;%24+./build+--with-ai;Shipping+real+products+with+Claude+Code+%26+Cursor;%24+status;Open+to+Junior+Software+Engineer+roles+_" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=2500&color=00FF41&background=000000&center=false&vCenter=false&multiline=true&width=620&height=230&lines=itay%402wito%3A~%24+whoami;itay_twito++%2F%2F++NOC+%26+QA+Specialist+%40+Cybersecurity;itay%402wito%3A~%24+cat+education.txt;B.Sc.+Computer+Science+%40+HIT++%2F%2F++Dean%27s+List;itay%402wito%3A~%24+.%2Fbuild.sh+--with-ai;%5BOK%5D+Shipping+real+products+with+Claude+Code+%26+Cursor;itay%402wito%3A~%24+.%2Fstatus.sh;%5BREADY%5D+Open+to+Junior+Software+Engineer+roles_" alt="bash terminal" />
 
 [![claude-code-hebrew.com](https://img.shields.io/badge/claude--code--hebrew.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.claude-code-hebrew.com)
 [![amirnet-150.com](https://img.shields.io/badge/amirnet--150.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.amirnet-150.com)
