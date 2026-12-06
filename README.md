@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1F2937&height=200&section=header&text=Itay%20Twito&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=NOC%20%26%20QA%20Specialist%20%E2%80%A2%20CS%20Graduate%20%E2%80%A2%20AI-Powered%20Builder&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1F2937&height=180&section=header&text=Itay%20Twito&fontSize=56&fontColor=ffffff&fontAlignY=40" width="100%"/>
 
 <a href="https://github.com/2wito">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0F766E&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Itay+%F0%9F%91%8B;NOC+%26+QA+Specialist+in+Cybersecurity;B.Sc.+Computer+Science+%40+HIT;I+build+real+products+with+AI+%F0%9F%A4%96;Open+to+Junior+Software+Engineer+roles" alt="Typing SVG" />
@@ -22,7 +22,7 @@
 - 🎓 **B.Sc. in Computer Science** from HIT, Dean's List every year
 - 🤖 I build and ship full products with AI tools: **Claude Code, Cursor and the Gemini API**
 - 🪖 Reserve commander in the IDF (Nahal)
-- 🌱 Currently: firmware/low-level work, automation and GRC (ISO/IEC 27001)
+- 🌱 Currently exploring: firmware/low-level development, automation and GRC (ISO/IEC 27001)
 - 🎯 Looking for: **Junior Software Engineer** roles
 
 ---
@@ -64,12 +64,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=2wito&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2wito&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2wito&theme=tokyonight" width="100%" />
 
 <img src="https://streak-stats.demolab.com?user=2wito&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=2wito&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
