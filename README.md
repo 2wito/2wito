@@ -1,73 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1F2937&height=180&section=header&text=Itay%20Twito&fontSize=56&fontColor=ffffff&fontAlignY=40" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003B00,100:000000&height=120&section=header&text=%3E_%20ACCESS%20GRANTED&fontSize=40&fontColor=00FF41&fontAlignY=55" width="100%"/>
 
-<a href="https://github.com/2wito">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0F766E&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Itay+%F0%9F%91%8B;NOC+%26+QA+Specialist+in+Cybersecurity;B.Sc.+Computer+Science+%40+HIT;I+build+real+products+with+AI+%F0%9F%A4%96;Open+to+Junior+Software+Engineer+roles" alt="Typing SVG" />
-</a>
+```diff
++  _____ _______   __     __  _________          _______ _______ ____
++ |_   _|__   __|/\ \   / / |__   __\ \        / /_   _|__   __/ __ \
++   | |    | |  /  \ \_/ /     | |   \ \  /\  / /  | |    | | | |  | |
++   | |    | | / /\ \   /      | |    \ \/  \/ /   | |    | | | |  | |
++  _| |_   | |/ ____ \| |       | |     \  /\  /   _| |_   | | | |__| |
++ |_____|  |_/_/    \_\_|       |_|      \/  \/   |_____|  |_|  \____/
+```
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%24+whoami;itay_twito+%2F%2F+NOC+%26+QA+Specialist+%40+Cybersecurity;%24+cat+education.txt;B.Sc.+Computer+Science+%40+HIT+%2F%2F+Dean's+List;%24+./build+--with-ai;Shipping+real+products+with+Claude+Code+%26+Cursor;%24+status;Open+to+Junior+Software+Engineer+roles+_" alt="Typing SVG" />
 
-[![Website](https://img.shields.io/badge/claude--code--hebrew.com-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://www.claude-code-hebrew.com)
-[![EZ AMIRNET](https://img.shields.io/badge/amirnet--150.com-1F2937?style=for-the-badge&logo=vercel&logoColor=white)](https://www.amirnet-150.com)
-![Profile views](https://komarev.com/ghpvc/?username=2wito&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS)
+[![claude-code-hebrew.com](https://img.shields.io/badge/claude--code--hebrew.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.claude-code-hebrew.com)
+[![amirnet-150.com](https://img.shields.io/badge/amirnet--150.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.amirnet-150.com)
+![Profile views](https://komarev.com/ghpvc/?username=2wito&style=for-the-badge&color=00FF41&label=VISITORS&labelColor=000000)
 
 </div>
 
 ---
 
-## 🙋‍♂️ About Me
+### `> cat about_me.txt`
 
-- 🛡️ **NOC & QA Specialist** at a cybersecurity company in Tel Aviv
-- 🎓 **B.Sc. in Computer Science** from HIT, Dean's List every year
-- 🤖 I build and ship full products with AI tools: **Claude Code, Cursor and the Gemini API**
-- 🪖 Reserve commander in the IDF (Nahal)
-- 🌱 Currently exploring: firmware/low-level development, automation and GRC (ISO/IEC 27001)
-- 🎯 Looking for: **Junior Software Engineer** roles
+```diff
++ [ROLE]      NOC & QA Specialist @ cybersecurity company, Tel Aviv
++ [EDU]       B.Sc. Computer Science, HIT  ::  Dean's List, every year
++ [STACK]     AI-assisted development: Claude Code, Cursor, Gemini API
++ [SERVICE]   IDF reserve commander (Nahal)
++ [EXPLORING] firmware / low-level dev, automation, GRC (ISO/IEC 27001)
++ [TARGET]    Junior Software Engineer roles
+```
 
 ---
 
-## 🛠️ Tech Stack
+### `> ls ./tech_stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,cpp,c,python,html,css&perline=12" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,cpp,c,python,html,css&perline=12&theme=dark" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,vercel,git,github,linux,bash,docker,vscode&perline=12" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,vercel,git,github,linux,bash,docker,vscode&perline=12&theme=dark" />
 
 <br/><br/>
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-000000?style=for-the-badge&logo=anthropic&logoColor=00FF41&labelColor=000000&color=0D0D0D)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=00FF41&labelColor=000000&color=0D0D0D)
+![Gemini API](https://img.shields.io/badge/Gemini_API-000000?style=for-the-badge&logo=googlegemini&logoColor=00FF41&labelColor=000000&color=0D0D0D)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+### `> ls ./projects --featured`
 
-| Project | What it is | Stack |
+| `PROJECT` | `DESCRIPTION` | `STACK` |
 | --- | --- | --- |
-| 📚 **[Claude Code in Hebrew: Zero to Hero](https://github.com/2wito/claude-zero-2-hero)** · [Live](https://www.claude-code-hebrew.com) | A free bilingual (Hebrew/English) interactive course that teaches non-developers to build real websites with Claude Code | Next.js 15 · React 19 · MDX · Tailwind |
-| 📝 **[EZ AMIRNET](https://github.com/2wito/Amirnet150)** · [Live](https://www.amirnet-150.com) | A free exam-simulation platform for the Israeli Amirnet English test | Next.js · TypeScript · Zustand |
-| ❤️ **[EZ-Health](https://github.com/2wito/EZ-Health)** · [Live](https://ez-health-six.vercel.app) | Apple Health analytics dashboard with an AI training coach: sleep, heart and activity trends | Next.js 15 · Prisma · PostgreSQL · Vercel AI SDK |
-| 👕 **[FitCheck AI](https://github.com/2wito/FitCheck-AI)** | A virtual closet and AI outfit generator with a drag-and-drop outfit canvas and a weather-aware stylist | Next.js 16 · Supabase · Prisma · Gemini |
-| 🖥️ **[(K) NOC (K) OUT](https://github.com/2wito/EZ-Dashboard)** | A command center for NOC teams: shift handoffs, customer health, tickets and runbooks on one screen | Vanilla HTML/CSS/JS, zero dependencies |
-| 🐧 **[Linux Zero to Hero](https://github.com/2wito/Linux-Zero-2-Hero)** | A free Hebrew-first guide to learning Linux from zero to advanced | Next.js · Tailwind |
-| 💰 **[Cost Manager](https://github.com/2wito/2026-cost-manager)** | A cost-tracking REST API built as four Node.js microservices | Node.js · Express · MongoDB · Pino |
+| 📟 **[Claude Code in Hebrew: Zero to Hero](https://github.com/2wito/claude-zero-2-hero)** · [Live](https://www.claude-code-hebrew.com) | A free bilingual (Hebrew/English) interactive course that teaches non-developers to build real websites with Claude Code | `Next.js 15` `React 19` `MDX` `Tailwind` |
+| 📟 **[EZ AMIRNET](https://github.com/2wito/Amirnet150)** · [Live](https://www.amirnet-150.com) | A free exam-simulation platform for the Israeli Amirnet English test | `Next.js` `TypeScript` `Zustand` |
+| 📟 **[EZ-Health](https://github.com/2wito/EZ-Health)** · [Live](https://ez-health-six.vercel.app) | Apple Health analytics dashboard with an AI training coach: sleep, heart and activity trends | `Next.js 15` `Prisma` `PostgreSQL` `Vercel AI SDK` |
+| 📟 **[FitCheck AI](https://github.com/2wito/FitCheck-AI)** | A virtual closet and AI outfit generator with a drag-and-drop outfit canvas and a weather-aware stylist | `Next.js 16` `Supabase` `Prisma` `Gemini` |
+| 📟 **[(K) NOC (K) OUT](https://github.com/2wito/EZ-Dashboard)** | A command center for NOC teams: shift handoffs, customer health, tickets and runbooks on one screen | `HTML` `CSS` `Vanilla JS` |
+| 📟 **[Linux Zero to Hero](https://github.com/2wito/Linux-Zero-2-Hero)** | A free Hebrew-first guide to learning Linux from zero to advanced | `Next.js` `Tailwind` |
+| 📟 **[Cost Manager](https://github.com/2wito/2026-cost-manager)** | A cost-tracking REST API built as four Node.js microservices | `Node.js` `Express` `MongoDB` `Pino` |
 
 ---
 
-## 📊 GitHub Stats
+### `> ./stats --live`
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2wito&theme=tokyonight" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2wito&theme=github_dark" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=2wito&theme=tokyonight&hide_border=true" />
-
+<img src="https://streak-stats.demolab.com?user=2wito&background=000000&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=008F11" />
 
 </div>
 
@@ -75,13 +81,17 @@
 
 <div align="center">
 
-### 🤝 Let's connect
+### `> ping itay --connect`
 
-[![Website](https://img.shields.io/badge/Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.claude-code-hebrew.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2wito)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itay-twito-2083812b9)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itay2wito@gmail.com)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.claude-code-hebrew.com)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://github.com/2wito)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.linkedin.com/in/itay-twito-2083812b9)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000&color=0D0D0D)](mailto:itay2wito@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:0F766E&height=100&section=footer" width="100%"/>
+```diff
++ connection established. thanks for visiting.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003B00,100:000000&height=40&section=footer" width="100%"/>
 
 </div>
