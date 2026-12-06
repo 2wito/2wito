@@ -2,16 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003B00,100:000000&height=120&section=header&text=%3E_%20ACCESS%20GRANTED&fontSize=40&fontColor=00FF41&fontAlignY=55" width="100%"/>
 
-```diff
-+  _____ _______   __     __  _________          _______ _______ ____
-+ |_   _|__   __|/\ \   / / |__   __\ \        / /_   _|__   __/ __ \
-+   | |    | |  /  \ \_/ /     | |   \ \  /\  / /  | |    | | | |  | |
-+   | |    | | / /\ \   /      | |    \ \/  \/ /   | |    | | | |  | |
-+  _| |_   | |/ ____ \| |       | |     \  /\  /   _| |_   | | | |__| |
-+ |_____|  |_/_/    \_\_|       |_|      \/  \/   |_____|  |_|  \____/
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=2500&color=00FF41&background=000000&center=false&vCenter=false&multiline=true&width=620&height=230&lines=itay%402wito%3A~%24+whoami;itay_twito++%2F%2F++NOC+%26+QA+Specialist+%40+Cybersecurity;itay%402wito%3A~%24+cat+education.txt;B.Sc.+Computer+Science+%40+HIT++%2F%2F++Dean%27s+List;itay%402wito%3A~%24+.%2Fbuild.sh+--with-ai;%5BOK%5D+Shipping+real+products+with+Claude+Code+%26+Cursor;itay%402wito%3A~%24+.%2Fstatus.sh;%5BREADY%5D+Open+to+Junior+Software+Engineer+roles_" alt="bash terminal" />
+<img src="./assets/terminal.svg" alt="itay@2wito terminal" width="100%" />
 
 [![claude-code-hebrew.com](https://img.shields.io/badge/claude--code--hebrew.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.claude-code-hebrew.com)
 [![amirnet-150.com](https://img.shields.io/badge/amirnet--150.com-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000&color=0D0D0D)](https://www.amirnet-150.com)
